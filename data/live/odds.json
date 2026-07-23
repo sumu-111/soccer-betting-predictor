@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-07-16T14:36:05.810435+08:00",
+  "source": "lottery_gov_cn",
+  "total_matches": 2,
+  "note": "赔率来源于竞彩官网 sporttery.cn，大小球由泊松比分分布推导。",
+  "matches": [
+    {
+      "source": "lottery_gov_cn",
+      "match_id": "2040540",
+      "match_num": "周六103",
+      "home": "FRA",
+      "away": "ENG",
+      "home_name_raw": "法国",
+      "away_name_raw": "英格兰",
+      "match_date": "2026-07-19",
+      "league": "",
+      "market": "1X2",
+      "odds": {
+        "home_win": 1.73,
+        "draw": 3.75,
+        "away_win": 3.52
+      },
+      "fetched_at": "2026-07-16T14:36:05.574560+08:00",
+      "hhad": {
+        "goal_line": "-1",
+        "home_win": 3.15,
+        "draw": 3.76,
+        "away_win": 1.83
+      },
+      "over_under": {
+        "line": 2.5,
+        "over_probability": 0.6601,
+        "under_probability": 0.3399,
+        "derived_over_odds": 1.08,
+        "derived_under_odds": 2.09,
+        "expected_goals_home": 2.2,
+        "expected_goals_away": 1.2
+      },
+      "fair_probabilities": {
+        "home_win": 0.5121,
+        "draw": 0.2362,
+        "away_win": 0.2517
+      }
+    },
+    {
+      "source": "lottery_gov_cn",
+      "match_id": "2040541",
+      "match_num": "周日104",
+      "home": "ESP",
+      "away": "ARG",
+      "home_name_raw": "西班牙",
+      "away_name_raw": "阿根廷",
+      "match_date": "2026-07-20",
+      "league": "",
+      "market": "1X2",
+      "odds": {
+        "home_win": 2.02,
+        "draw": 2.75,
+        "away_win": 3.7
+      },
+      "fetched_at": "2026-07-16T14:36:05.574560+08:00",
+      "hhad": {
+        "goal_line": "-1",
+        "home_win": 4.6,
+        "draw": 3.45,
+        "away_win": 1.61
+      },
+      "over_under": {
+        "line": 2.5,
+        "over_probability": 0.6602,
+        "under_probability": 0.3398,
+        "derived_over_odds": 1.08,
+        "derived_under_odds": 2.09,
+        "expected_goals_home": 1.547,
+        "expected_goals_away": 1.853
+      },
+      "fair_probabilities": {
+        "home_win": 0.4385,
+        "draw": 0.3221,
+        "away_win": 0.2394
+      }
+    }
+  ]
+}

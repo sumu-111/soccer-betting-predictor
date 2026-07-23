@@ -1,0 +1,707 @@
+{
+    "_meta": "Real group stage results from football-data skill, collected 2026-07-01",
+    "matches": [
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "RSA",
+            "hg": 2,
+            "home": "MEX"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "CZE",
+            "hg": 2,
+            "home": "KOR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "BIH",
+            "hg": 1,
+            "home": "CAN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "PAR",
+            "hg": 4,
+            "home": "USA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "SUI",
+            "hg": 1,
+            "home": "QAT"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "MAR",
+            "hg": 1,
+            "home": "BRA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "SCO",
+            "hg": 0,
+            "home": "HAI"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "TUR",
+            "hg": 2,
+            "home": "AUS"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "CUW",
+            "hg": 7,
+            "home": "GER"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "JPN",
+            "hg": 2,
+            "home": "NED"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "ECU",
+            "hg": 1,
+            "home": "CIV"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "TUN",
+            "hg": 5,
+            "home": "SWE"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "CPV",
+            "hg": 0,
+            "home": "ESP"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "EGY",
+            "hg": 1,
+            "home": "BEL"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "URU",
+            "hg": 1,
+            "home": "KSA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "NZL",
+            "hg": 2,
+            "home": "IRN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "SEN",
+            "hg": 3,
+            "home": "FRA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 4,
+            "away": "NOR",
+            "hg": 1,
+            "home": "IRQ"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "ALG",
+            "hg": 3,
+            "home": "ARG"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "JOR",
+            "hg": 3,
+            "home": "AUT"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "COD",
+            "hg": 1,
+            "home": "POR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "CRO",
+            "hg": 4,
+            "home": "ENG"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "PAN",
+            "hg": 1,
+            "home": "GHA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "COL",
+            "hg": 1,
+            "home": "UZB"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "RSA",
+            "hg": 1,
+            "home": "CZE"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "BIH",
+            "hg": 4,
+            "home": "SUI"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "QAT",
+            "hg": 6,
+            "home": "CAN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "KOR",
+            "hg": 1,
+            "home": "MEX"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "AUS",
+            "hg": 2,
+            "home": "USA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "MAR",
+            "hg": 0,
+            "home": "SCO"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "HAI",
+            "hg": 3,
+            "home": "BRA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "PAR",
+            "hg": 0,
+            "home": "TUR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "SWE",
+            "hg": 5,
+            "home": "NED"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "CIV",
+            "hg": 2,
+            "home": "GER"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "CUW",
+            "hg": 0,
+            "home": "ECU"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 4,
+            "away": "JPN",
+            "hg": 0,
+            "home": "TUN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "KSA",
+            "hg": 4,
+            "home": "ESP"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "IRN",
+            "hg": 0,
+            "home": "BEL"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "CPV",
+            "hg": 2,
+            "home": "URU"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "EGY",
+            "hg": 1,
+            "home": "NZL"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "AUT",
+            "hg": 2,
+            "home": "ARG"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "IRQ",
+            "hg": 3,
+            "home": "FRA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "SEN",
+            "hg": 3,
+            "home": "NOR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "ALG",
+            "hg": 1,
+            "home": "JOR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "UZB",
+            "hg": 5,
+            "home": "POR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "GHA",
+            "hg": 0,
+            "home": "ENG"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "CRO",
+            "hg": 0,
+            "home": "PAN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "COD",
+            "hg": 1,
+            "home": "COL"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "CAN",
+            "hg": 2,
+            "home": "SUI"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "QAT",
+            "hg": 3,
+            "home": "BIH"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "BRA",
+            "hg": 0,
+            "home": "SCO"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "HAI",
+            "hg": 4,
+            "home": "MAR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "MEX",
+            "hg": 0,
+            "home": "CZE"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "KOR",
+            "hg": 1,
+            "home": "RSA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "GER",
+            "hg": 2,
+            "home": "ECU"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "CIV",
+            "hg": 0,
+            "home": "CUW"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "NED",
+            "hg": 1,
+            "home": "TUN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "SWE",
+            "hg": 1,
+            "home": "JPN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "AUS",
+            "hg": 0,
+            "home": "PAR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "USA",
+            "hg": 3,
+            "home": "TUR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 4,
+            "away": "FRA",
+            "hg": 1,
+            "home": "NOR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "IRQ",
+            "hg": 5,
+            "home": "SEN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "ESP",
+            "hg": 0,
+            "home": "URU"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "KSA",
+            "hg": 0,
+            "home": "CPV"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 5,
+            "away": "BEL",
+            "hg": 1,
+            "home": "NZL"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "IRN",
+            "hg": 1,
+            "home": "EGY"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "ENG",
+            "hg": 0,
+            "home": "PAN"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "GHA",
+            "hg": 2,
+            "home": "CRO"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "POR",
+            "hg": 0,
+            "home": "COL"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "UZB",
+            "hg": 3,
+            "home": "COD"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "ARG",
+            "hg": 1,
+            "home": "JOR"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 3,
+            "away": "AUT",
+            "hg": 3,
+            "home": "ALG"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "CAN",
+            "hg": 0,
+            "home": "RSA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 1,
+            "away": "JPN",
+            "hg": 2,
+            "home": "BRA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 2,
+            "away": "NOR",
+            "hg": 1,
+            "home": "CIV"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "SWE",
+            "hg": 3,
+            "home": "FRA"
+        },
+        {
+            "stage": "GROUP",
+            "ag": 0,
+            "away": "ECU",
+            "hg": 2,
+            "home": "MEX"
+        },
+        {
+            "stage": "R16",
+            "ag": 2,
+            "away": "MEX",
+            "hg": 2,
+            "home": "ENG",
+            "date": "2026-07-06",
+            "goals": [
+                {
+                    "minute": 60,
+                    "scorer": "Kane",
+                    "penalty": true,
+                    "team": "ENG"
+                },
+                {
+                    "minute": 69,
+                    "scorer": "Jiménez",
+                    "penalty": true,
+                    "team": "MEX"
+                }
+            ]
+        },
+        {
+            "stage": "R16",
+            "ag": 1,
+            "away": "ESP",
+            "hg": 0,
+            "home": "POR",
+            "date": "2026-07-07",
+            "goals": [
+                {
+                    "minute": 91,
+                    "scorer": "Merino",
+                    "team": "ESP"
+                }
+            ]
+        },
+        {
+            "stage": "R16",
+            "ag": 4,
+            "away": "BEL",
+            "hg": 1,
+            "home": "USA",
+            "date": "2026-07-07",
+            "goals": [
+                {
+                    "minute": 9,
+                    "scorer": "De Ketelaere",
+                    "team": "BEL"
+                },
+                {
+                    "minute": 31,
+                    "scorer": "Tillman",
+                    "team": "USA"
+                },
+                {
+                    "minute": 33,
+                    "scorer": "De Ketelaere",
+                    "team": "BEL"
+                },
+                {
+                    "minute": 57,
+                    "scorer": "Vanaken",
+                    "team": "BEL"
+                },
+                {
+                    "minute": 93,
+                    "scorer": "Lukaku",
+                    "team": "BEL"
+                }
+            ]
+        },
+        {
+            "stage": "QF",
+            "ag": 0,
+            "away": "MAR",
+            "hg": 2,
+            "home": "FRA",
+            "date": "2026-07-10",
+            "goals": [
+                {
+                    "minute": 60,
+                    "scorer": "Mbappé",
+                    "team": "FRA"
+                },
+                {
+                    "minute": 66,
+                    "scorer": "Dembélé",
+                    "team": "FRA"
+                }
+            ]
+        },
+        {
+            "stage": "QF",
+            "ag": 1,
+            "away": "BEL",
+            "hg": 2,
+            "home": "ESP",
+            "date": "2026-07-11",
+            "goals": [
+                {
+                    "minute": 30,
+                    "scorer": "Fabián Ruiz",
+                    "team": "ESP"
+                },
+                {
+                    "minute": 41,
+                    "scorer": "De Ketelaere",
+                    "team": "BEL"
+                },
+                {
+                    "minute": 88,
+                    "scorer": "Merino",
+                    "team": "ESP"
+                }
+            ]
+        },
+        {
+            "stage": "SF",
+            "ag": 0,
+            "away": "FRA",
+            "hg": 2,
+            "home": "ESP",
+            "date": "2026-07-14",
+            "goals": [
+                {
+                    "minute": 22,
+                    "scorer": "Oyarzabal",
+                    "penalty": true,
+                    "team": "ESP"
+                },
+                {
+                    "minute": 58,
+                    "scorer": "Porro",
+                    "team": "ESP"
+                }
+            ]
+        },
+        {
+            "stage": "SF",
+            "ag": 2,
+            "away": "ARG",
+            "hg": 1,
+            "home": "ENG",
+            "date": "2026-07-15",
+            "goals": [
+                {
+                    "minute": 55,
+                    "scorer": "Gordon",
+                    "team": "ENG"
+                },
+                {
+                    "minute": 85,
+                    "scorer": "Enzo Fernandez",
+                    "team": "ARG"
+                },
+                {
+                    "minute": 90,
+                    "scorer": "Lautaro Martinez",
+                    "team": "ARG"
+                }
+            ]
+        }
+    ]
+}

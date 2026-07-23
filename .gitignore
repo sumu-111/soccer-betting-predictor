@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Temp / scratch
+temp/
+*.json.tmp
+temp_*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Live data snapshots (optional — uncomment to exclude)
+# data/live/odds.json
+# data/live/pred_*.json
+
+# Virtual env
+venv/
+.venv/
+env/

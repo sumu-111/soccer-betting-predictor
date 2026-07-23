@@ -1,0 +1,34 @@
+{
+  "model_version": "2026.6",
+  "command": "match",
+  "mode": "knockout",
+  "teams": {
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "name_cn": "法国"
+    },
+    "away": {
+      "code": "ENG",
+      "name": "England",
+      "name_cn": "英格兰"
+    }
+  },
+  "expected_goals": {
+    "FRA": 2.2032,
+    "ENG": 1.6092
+  },
+  "probabilities": {
+    "home_win": 0.4926,
+    "draw": 0.1917,
+    "away_win": 0.3157
+  },
+  "main_prediction": {
+    "type": "advancement",
+    "regulation_direction": "home",
+    "advancement_probabilities": {
+      "FRA": 0.6047,
+      "ENG": 0.3953
+    }
+  }
+}

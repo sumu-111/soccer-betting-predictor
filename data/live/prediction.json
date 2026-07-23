@@ -1,0 +1,47 @@
+{
+  "model_version": "2026.6",
+  "command": "match",
+  "mode": "knockout",
+  "teams": {
+    "home": {
+      "code": "ENG",
+      "name": "England",
+      "name_cn": "英格兰",
+      "elo": 1989.0,
+      "group": "L",
+      "host": false
+    },
+    "away": {
+      "code": "ARG",
+      "name": "Argentina",
+      "name_cn": "阿根廷",
+      "elo": 2120.0,
+      "group": "J",
+      "host": false
+    }
+  },
+  "expected_goals": {
+    "ENG": 1.2905,
+    "ARG": 2.4284
+  },
+  "probabilities": {
+    "home_win": 0.2389,
+    "draw": 0.186,
+    "away_win": 0.575
+  },
+  "main_prediction": {
+    "type": "advancement",
+    "team": {
+      "code": "ARG",
+      "name": "Argentina",
+      "name_cn": "阿根廷",
+      "elo": 2120.0
+    },
+    "label": "阿根廷晋级",
+    "regulation_direction": "away",
+    "advancement_probabilities": {
+      "ENG": 0.3091,
+      "ARG": 0.6909
+    }
+  }
+}
